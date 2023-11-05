@@ -1,5 +1,5 @@
 # Método Simpson 1/3
-## Descrición:
+### Descrición:
 Es un método para resolver integrales definidas, en el cual se conectan 3 puntos 
 sucesivos sobre la curva para generar un polinomio de segundo grado mediante una 
 interpolación. Las fórmulas resultantes del calculo de la integral bajo los polinomios 
