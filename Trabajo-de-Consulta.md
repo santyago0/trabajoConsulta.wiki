@@ -16,6 +16,7 @@ Para empezar se calcula $\bar{x}$, y para ello utilizamos esta fórmula:
 $$\bar{x} = \frac{a+b}{2}$$
 
 Y el resultado del cálculo sería:
+
 $\bar{x} = \frac{3 + 5}{2}$
  
 $\bar{x} = \frac{8}{2}$
@@ -24,6 +25,7 @@ $\bar{x} = 4$
 
 Después de calcular $\bar{x}$, procedemos a evaluar la función $f(x)$ con los límites 
 de la integral y el valor de $\bar{x}$; entonces $f(a)$ se calcula así:
+
 $f(3) = -(3^2) + 8(3) - 12$
 
 $f(3) = -9 + 24 - 12$
@@ -54,6 +56,7 @@ $f(4) = 4$
 
 Una vez evaluados los límites y $\bar{x}$ en la función, se realiza el cálculo con la 
 fórmula antes dada:
+
 $I \cong (b - a) \frac{f(a) + 4 f(\bar{x}) + f(b)}{6}$
 
 $I \cong (5 - 3) \frac{3 + 4(4) + 3}{6}$
