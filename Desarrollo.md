@@ -47,6 +47,7 @@ def funcion1(x: Double): Double =
 integracion(funcion1, 3, 5)
 ```
 Y el resultado que nos da es: ``val res0: Double = 7.333333333333333``
+
 2. $I = \int_0^2 3x^2 \ dx \cong 8$
     
     Función: $3x^2$
@@ -59,6 +60,7 @@ def funcion2(x: Double): Double =
 integracion(funcion2, 0, 2)
 ```
 Resultado: ``val res1: Double = 8.0``
+
 3. $I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \cong 3.333$
     
     Función: $x + 2x^2 - x^3 + 5x^4$
@@ -71,6 +73,7 @@ def funcion3(x: Double): Double =
 integracion(funcion3, -1, 1)
 ```
 Resultado: ``val res2: Double = 4.666666666666667``
+
 4. $I = \int_1^2 \frac {2x + 1}{x^2 + x} \ dx \cong 1.09861$
     
     Función: $\frac {2x + 1}{x^2 + x}$
@@ -83,6 +86,7 @@ def funcion4(x: Double): Double =
 integracion(funcion4, 1, 2)
 ```
 Resultado: ``val res3: Double = 1.388888888888889``
+
 5. $I = \int_0^1 e^x \ dx \cong 1.71828$
 
     Función: $e^x$
@@ -95,6 +99,7 @@ def funcion5(x: Double): Double =
 integracion(funcion5, 0, 1)
 ```
 Resultado: ``val res4: Double = 1.286380304743174``
+
 6. $I = \int_2^3 \frac {1}{\sqrt{x-1}} \ dx \cong 0.828427$
     
     Función: $\frac {1}{\sqrt{x-1}}$
@@ -107,6 +112,7 @@ def funcion6(x: Double): Double =
 integracion(funcion6, 2, 3)
 ```
 Resultado: ``val res5: Double = 0.9511844635310913``
+
 7. $I = \int_0^1 \frac {1}{1 + x^2} \ dx \cong 0.785398$
 
     Función: $\frac {1}{1 + x^2}$
