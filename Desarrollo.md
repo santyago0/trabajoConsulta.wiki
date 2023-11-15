@@ -27,6 +27,3 @@ Sabiendo que la función que recibe como parámetro devuelve un **real**, y dent
 función se realizan cálculos con esta función, lo más lógico sería que nuestra función
 ``integracion()`` devuelva un **real** también, de esta manera se evita cualquier error
 a la hora de ejecutar el código.
-```{mypython results='hold'}
-print('Hola!')
-```
