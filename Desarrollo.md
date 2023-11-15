@@ -125,3 +125,51 @@ def funcion7(x: Double): Double =
 integracion(funcion7, 0, 1)
 ```
 Resultado: ``val res6: Double = 0.9166666666666666``
+
+
+# CÁLCULO DEL ERROR EN LAS APROXIMACIONES
+Para poder calcular el error en cada aproximación, debesmos tener encuenta la siguiente
+fórmula: $|valorEsperado - valorObtenido|$. Con esta fórmula podemos crear una función
+que calcule el error en cada una de las aproximaciones realizadas.
+
+Para ello primero vamos a almacenar en un ``val aprox_`` los resultados de las aproximaciones,
+para que estos valores los ingresemos en la función junto con el *valor esperado*.
+```scala
+val aprox1 = integracion(funcion1, 3, 5)
+val aprox2 = integracion(funcion2, 0, 2)
+...
+```
+La función tendría la siguiente estructura:
+```scala
+def error(vE: Double, vO: Double) = Math.abs(vE - vO)
+```
+Y para hacer el cálculo llamamos a la función pasandole como parámetros el valor esperado
+con el valor obtenido, previamente almacenado en un ``val aprox_``
+1. ```scala
+   error(7.33, aprox1)
+   ```
+   Resultado: ``val res0: Double = 0.0033333333333329662``
+2. ```scala
+   error(8, aprox2)
+   ```
+   Resultado: ``val res1: Double = 0.0``
+3. ```scala
+   error(3.333, aprox3)
+   ```
+   Resultado: ``val res2: Double = 1.3336666666666668``
+4. ```scala
+   error(1.09861, aprox4)
+   ```
+   Resultado: ``val res3: Double = 0.290278888888889``
+5. ```scala
+   error(1.71828, aprox5)
+   ```
+   Resultado: ``val res4: Double = 0.4318996952568259``
+6. ```scala
+   error(0.828427, aprox6)
+   ```
+   Resultado: ``val res5: Double = 0.1227574635310913``
+7. ```scala
+   error(0.785378, aprox7)
+   ```
+   Resultado: ``val res6: Double = 0.1312886666666666``
