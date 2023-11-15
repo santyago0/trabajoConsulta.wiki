@@ -108,14 +108,14 @@ de la función a integrar de los siguientes ejercicios.
     ```
     Resultado: ``val res5: Double = 0.9511844635310913``
 7. $I = \int_0^1 \frac {1}{1 + x^2} \ dx \cong 0.785398$
-    
+
     Función: $\frac {1}{1 + x^2}$
-    ```scala
-    def funcion7(x: Double): Double =
-      1/(1 + Math.pow(x, 2))
-    ```
+```scala
+def funcion7(x: Double): Double =
+  1/(1 + Math.pow(x, 2))
+```
     Límites de integración: ``0`` y ``2``
-    ```scala
-    integracion(funcion7, 0, 1)
-    ```
+```scala
+integracion(funcion7, 0, 1)
+```
     Resultado: ``val res6: Double = 0.9166666666666666``
