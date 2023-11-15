@@ -34,7 +34,7 @@ Para realizar la aproximación del valor, a nuestra función ``integracion()`` l
 pasar una función como parámetro, para ello la vamos a definir, una función dependiendo
 de la función a integrar de los siguientes ejercicios.
 
-1. $$I = \int_3^5 (-x^2 + 8x - 12) \ dx \cong 7.33$$
+1. $I = \int_3^5 (-x^2 + 8x - 12) \ dx \cong 7.33$
     
     Aquí la función es $-x^2 + 8x - 12$, entonces la función quedaría:
     ```scala
@@ -47,7 +47,7 @@ de la función a integrar de los siguientes ejercicios.
     integracion(funcion1, 3, 5)
     ```
     Y el resultado que nos da es: ``val res0: Double = 7.333333333333333``
-2. $$I = \int_0^2 3x^2 \ dx \cong 8$$
+2. $I = \int_0^2 3x^2 \ dx \cong 8$
     
     Función: $3x^2$
     ```scala
@@ -59,7 +59,7 @@ de la función a integrar de los siguientes ejercicios.
     integracion(funcion2, 0, 2)
     ```
     Resultado: ``val res1: Double = 8.0``
-3. $$I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \cong 3.333$$
+3. $I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \cong 3.333$
     
     Función: $x + 2x^2 - x^3 + 5x^4$
     ```scala
@@ -71,7 +71,7 @@ de la función a integrar de los siguientes ejercicios.
     integracion(funcion3, -1, 1)
     ```
     Resultado: ``val res2: Double = 4.666666666666667``
-4. $$I = \int_1^2 \frac {2x + 1}{x^2 + x} \ dx \cong 1.09861$$
+4. $I = \int_1^2 \frac {2x + 1}{x^2 + x} \ dx \cong 1.09861$
     
     Función: $\frac {2x + 1}{x^2 + x}$
     ```scala
@@ -83,7 +83,7 @@ de la función a integrar de los siguientes ejercicios.
     integracion(funcion4, 1, 2)
     ```
     Resultado: ``val res3: Double = 1.388888888888889``
-5. $$I = \int_0^1 e^x \ dx \cong 1.71828$$
+5. $I = \int_0^1 e^x \ dx \cong 1.71828$
 
     Función: $e^x$
     ```scala
@@ -95,7 +95,7 @@ de la función a integrar de los siguientes ejercicios.
     integracion(funcion5, 0, 1)
     ```
     Resultado: ``val res4: Double = 1.286380304743174``
-6. $$I = \int_2^3 \frac {1}{\sqrt{x-1}} \ dx \cong 0.828427$$
+6. $I = \int_2^3 \frac {1}{\sqrt{x-1}} \ dx \cong 0.828427$
     
     Función: $\frac {1}{\sqrt{x-1}}$
     ```scala
@@ -107,7 +107,7 @@ de la función a integrar de los siguientes ejercicios.
     integracion(funcion6, 2, 3)
     ```
     Resultado: ``val res5: Double = 0.9511844635310913``
-7. $$I = \int_0^1 \frac {1}{1 + x^2} \ dx \cong 0.785398$$
+7. $I = \int_0^1 \frac {1}{1 + x^2} \ dx \cong 0.785398$
     
     Función: $\frac {1}{1 + x^2}$
     ```scala
