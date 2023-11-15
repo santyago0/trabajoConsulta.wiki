@@ -17,8 +17,8 @@ función ``integracion()`` tiene que cumplir con esa estructura; recibir un
 
 Dentro del cuerpo de la función, se declara un valor ``val x``, que se calcula con los
 parámetros de tipo **entero** que recibe la función; el tipo de dato no está definido
-para que **Scala** lo defina cuando se calcule. Y también está la fórmula que nos ayuda a
-calcular el valor para la integral definida,
+para que **Scala** le de el tipo de dato cuando se ejecute. Y también está la fórmula que
+nos ayuda a calcular el valor para la integral definida,
 $(b - a) \frac{f(a) + 4 f(\bar{x}) + f(b)}{6}$,
 la cual dentro de la función está declarada de la siguiente forma:
 ``(b - a)*((f(a) + (4 * f(x)) + f(b))/6)``
@@ -31,8 +31,8 @@ a la hora de ejecutar el código.
 
 # APROXIMACIÓN DEL VALOR DE INTEGRALES DEFINIDAS
 Para realizar la aproximación del valor, a nuestra función ``integracion()`` le debemos
-pasar una función como parámetro, para ello la vamos a definir, una función dependiendo
-de la función a integrar de los siguientes ejercicios.
+pasar una función como parámetro, para ello se define una función para cada integral de
+los ejercicios propuestos.
 
 1. $$I = \int_3^5 (-x^2 + 8x - 12) \ dx \cong 7.33$$
     
@@ -128,12 +128,12 @@ Resultado: ``val res6: Double = 0.9166666666666666``
 
 
 # CÁLCULO DEL ERROR EN LAS APROXIMACIONES
-Para poder calcular el error en cada aproximación, debesmos tener encuenta la siguiente
+Para poder calcular el error en cada aproximación, debemos tener encuenta la siguiente
 fórmula: $|valorEsperado - valorObtenido|$. Con esta fórmula podemos crear una función
 que calcule el error en cada una de las aproximaciones realizadas.
 
 Para ello primero vamos a almacenar en un ``val aprox_`` los resultados de las aproximaciones,
-para que estos valores los ingresemos en la función junto con el *valor esperado*.
+para después ingresarlos en la función junto con el *valor esperado*.
 ```scala
 val aprox1 = integracion(funcion1, 3, 5)
 val aprox2 = integracion(funcion2, 0, 2)
@@ -141,35 +141,38 @@ val aprox2 = integracion(funcion2, 0, 2)
 ```
 La función tendría la siguiente estructura:
 ```scala
-def error(vE: Double, vO: Double) = Math.abs(vE - vO)
+def calculoError(vE: Double, vO: Double) = Math.abs(vE - vO)
 ```
-Y para hacer el cálculo llamamos a la función pasandole como parámetros el valor esperado
-con el valor obtenido, previamente almacenado en un ``val aprox_``
+Y para hacer el cálculo llamamos a la función pasandole como parámetros el *valor esperado*
+con el *valor obtenido*; previamente almacenado en un ``val aprox_``
 1. ```scala
-   error(7.33, aprox1)
+   calculoError(7.33, aprox1)
    ```
    Resultado: ``val res0: Double = 0.0033333333333329662``
 2. ```scala
-   error(8, aprox2)
+   calculoError(8, aprox2)
    ```
    Resultado: ``val res1: Double = 0.0``
 3. ```scala
-   error(3.333, aprox3)
+   calculoError(3.333, aprox3)
    ```
    Resultado: ``val res2: Double = 1.3336666666666668``
 4. ```scala
-   error(1.09861, aprox4)
+   calculoError(1.09861, aprox4)
    ```
    Resultado: ``val res3: Double = 0.290278888888889``
 5. ```scala
-   error(1.71828, aprox5)
+   calculoError(1.71828, aprox5)
    ```
    Resultado: ``val res4: Double = 0.4318996952568259``
 6. ```scala
-   error(0.828427, aprox6)
+   calculoError(0.828427, aprox6)
    ```
    Resultado: ``val res5: Double = 0.1227574635310913``
 7. ```scala
-   error(0.785378, aprox7)
+   calculoError(0.785378, aprox7)
    ```
    Resultado: ``val res6: Double = 0.1312886666666666``
+
+Con estos resultados podemos observar como el margen de error es mínimo, por lo tanto podríamos
+decir que el método **Simpson 1/3** es bastante preciso a la hora de calcular integrales definidas.
