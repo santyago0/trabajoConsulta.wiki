@@ -27,3 +27,87 @@ Sabiendo que la función que recibe como parámetro devuelve un **real**, y dent
 función se realizan cálculos con esta función, lo más lógico sería que nuestra función
 ``integracion()`` devuelva un **real** también, de esta manera se evita cualquier error
 a la hora de ejecutar el código.
+
+# APROXIMACIÓN DEL VALOR DE INTEGRALES DEFINIDAS
+Para realizar la aproximación del valor, a nuestra función ``integracion()`` le debemos
+pasar una función como parámetro, para ello la vamos a definir, una función dependiendo
+de la función a integrar de los siguientes ejercicios.
+
+1. $$I = \int_3^5 (-x^2 + 8x - 12) \ dx \cong 7.33$$
+    Aquí la función es $-x^2 + 8x - 12$, entonces la función quedaría:
+    ```scala
+    def funcion1(x: Double): Double =
+      -Math.pow(x, 2) + (8 * x) - 12
+    ```
+    Esta función entra como parámetro en ``integracion()`` junto con los límites de
+    integración, que en esta integral son ``3`` y ``5``
+    ```scala
+    integracion(funcion1, 3, 5)
+    ```
+    Y el resultado que nos da es: ``val res0: Double = 7.333333333333333``
+2. $$I = \int_0^2 3x^2 \ dx \cong 8$$
+    Función: $3x^2$
+    ```scala
+    def funcion2(x: Double): Double =
+      3 * Math.pow(x, 2)
+    ```
+    Límites de integración: ``0`` y ``2``
+    ```scala
+    integracion(funcion2, 0, 2)
+    ```
+    Resultado: ``val res1: Double = 8.0``
+3. $$I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \cong 3.333$$
+    Función: $x + 2x^2 - x^3 + 5x^4$
+    ```scala
+    def funcion3(x: Double): Double =
+      x + (2 * Math.pow(x, 2)) - Math.pow(x, 3) + (5 * Math.pow(x, 4))
+    ```
+    Límites de integración: ``0`` y ``2``
+    ```scala
+    integracion(funcion3, -1, 1)
+    ```
+    Resultado: ``val res2: Double = 4.666666666666667``
+4. $$I = \int_1^2 \frac {2x + 1}{x^2 + x} \ dx \cong 1.09861$$
+    Función: $\frac {2x + 1}{x^2 + x}$
+    ```scala
+    def funcion4(x: Double): Double =
+      ((2 * x) + 1)/(Math.pow(x, 2) + x)
+    ```
+    Límites de integración: ``0`` y ``2``
+    ```scala
+    integracion(funcion4, 1, 2)
+    ```
+    Resultado: ``val res3: Double = 1.388888888888889``
+5. $$I = \int_0^1 e^x \ dx \cong 1.71828$$
+    Función: $e^x$
+    ```scala
+    def funcion5(x: Double): Double =
+      Math.pow(Math.E, x)
+    ```
+    Límites de integración: ``0`` y ``2``
+    ```scala
+    integracion(funcion5, 0, 1)
+    ```
+    Resultado: ``val res4: Double = 1.286380304743174``
+6. $$I = \int_2^3 \frac {1}{\sqrt{x-1}} \ dx \cong 0.828427$$
+    Función: $\frac {1}{\sqrt{x-1}}$
+    ```scala
+    def funcion6(x: Double): Double =
+      1/Math.sqrt(x - 1)
+    ```
+    Límites de integración: ``0`` y ``2``
+    ```scala
+    integracion(funcion6, 2, 3)
+    ```
+    Resultado: ``val res5: Double = 0.9511844635310913``
+7. $$I = \int_0^1 \frac {1}{1 + x^2} \ dx \cong 0.785398$$
+    Función: $\frac {1}{1 + x^2}$
+    ```scala
+    def funcion7(x: Double): Double =
+      1/(1 + Math.pow(x, 2))
+    ```
+    Límites de integración: ``0`` y ``2``
+    ```scala
+    integracion(funcion7, 0, 1)
+    ```
+    Resultado: ``val res6: Double = 0.9166666666666666``
